@@ -1,8 +1,78 @@
 # Welcome to the IBM-LOG-ANALYSIS wiki!
 
-## **Team:**
+## **Team:** Sparkers
 
 ### **Pillala Navya Ramya Sirisha**
 ### **K.N.V.Sai Indra Kumar**
-### **Sasslen Reza Shaik**
+### **Sasleen Reza Shaik**
+
+## **AIM:**
+**Analysis On IBM-Log Data**
+
+## [**Dataset**](https://drive.google.com/drive/folders/1TQcuwACqg5SU42LeSLXvUDMiQa2u52X5)
+
+# Implemented Using:
+
+## Elastic search, Logstash and Kibana
+
+# E-L-K Stack:
+Elasticsearch is a distributed, JSON-based search and analytics engine designed for horizontal scalability, maximum reliability, and easy management.
+
+Logstash is a dynamic data collection pipeline with an extensible plugin ecosystem and strong Elasticsearch synergy. This stores the input data and stores the indexed data in the kibana localhost.
+
+Kibana gives the visualization of data through a UI.
+
+## Pre-requisite:
+
+Main dependency for installing the ELK stack is Java. Make sure to install java 8 or above.
+
+Install ElasticSearch, Logstash and kibana. You can follow the steps included in the document. Check if all the installations are done perfectly.
+
+## Configure Logstash
+
+Next configure the logstash, specify the following sections in the configuration file.
+Config File
+
+The three sections are: input filter output
+
+Input:
+Logs File
+
+In this we can specify the .data input file that contains the log files. This input is used to index the data for the kibana.
+
+**Filter:** We can specify separators and columns present in the input file. we can also change data types of the column. By default kibana takes each column as a textvalue. Mutate is used to convert the datatypes.
+
+**Output:** In this we need to specify where the indexed log data should be stored and visualized.Here we specified the output in the localhost of kibana. we should also specify the input and output file name.
+Implementation:
+
+To insert the log data file data into the elasticsearch you have to notify the Logstash server.
+## Kibana:
+### Dashboard Page
+
+The Dashboard page displays a collection of saved visualizations. Here you can either add new visualizations or you can use any saved visualization as well.
+Visualize Page
+
+Visualize page enables to visualize the data present in your Elasticsearch indices, in the form of charts, bars, pies etc. Here we can even build the dashboards which will display the related visualizations based on Elasticsearch queries. Here different types of visualization options are provided.
+
+_**Steps for Visualizing Pattern:**_
+
+    1. To visualize any pattern goto the visualize tab of kibana and add new pattern.
+
+    2. Here we get a list of visualization types to select like bar graph, pie chart,line graph etc...
+
+    3. Once we select the pattern type, we get the list of indexed files as a source to select.
+
+    4. Then we get the x-axis and y-axis to configure the data columns.
+
+    5. In both the axis there are different operators like min,max,count,sum,range,date,histogram etc..
+
+    6. Once the operator is selected we should select the column/field on which this should be applied.
+
+    7. Now depends on the pattern type we selected,we get the required output.
+
+    8. We can also select the labels and colors on both the axis if needed.
+
+Now we can save the analysed data add to the dashboard to visualize the data. Each visualized pattern will have the name and a link that can be added externally.
+
+
 
